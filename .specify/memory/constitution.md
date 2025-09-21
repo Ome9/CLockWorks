@@ -1,50 +1,41 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: NEW → 1.0.0
+- Added sections: Core Principles, Development Standards, Quality Assurance
+- New principles: TypeScript-First, Component-Driven Development, User Experience Focus, Performance & Accessibility, Test-Driven Development
+- Templates requiring updates: ✅ all templates validated for alignment
+- Follow-up TODOs: None - all placeholders filled
+-->
+
+# PokiDex Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. TypeScript-First
+Every component, service, and utility MUST be written in TypeScript with strict type checking enabled. Type definitions must be comprehensive, exported properly, and leverage TypeScript's full capabilities including generics, utility types, and advanced patterns. No any types allowed except for legitimate third-party integration scenarios with proper justification.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Component-Driven Development
+UI components must be self-contained, reusable, and follow Material-UI design system patterns. Each component MUST have clear props interfaces, proper error boundaries, and comprehensive documentation. Components should be atomic, composable, and testable in isolation.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. User Experience Focus (NON-NEGOTIABLE)
+Every feature must prioritize user experience through responsive design, accessibility compliance (WCAG 2.1 AA), and performance optimization. Interactive elements must provide immediate feedback, loading states must be handled gracefully, and the interface must be intuitive without requiring documentation.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Performance & Accessibility
+Web applications must achieve Lighthouse scores of 90+ across all categories. Bundle sizes must be optimized through code splitting and tree shaking. All interactive elements must be keyboard navigable and screen reader compatible. Time-critical updates (like clock displays) must be smooth and efficient.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Test-Driven Development
+Critical functionality requires tests written before implementation. Unit tests for components using React Testing Library, integration tests for user workflows, and visual regression tests for UI consistency. Clock accuracy and timing precision must be validated through automated testing.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Development Standards
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+TypeScript configuration must enforce strict mode with comprehensive type checking. ESLint and Prettier must be configured for consistent code formatting. Material-UI theme customization should follow design system principles with proper spacing, typography, and color schemes. Git commits must follow conventional commit format with meaningful messages.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Quality Assurance
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Code reviews are mandatory for all changes. Automated CI/CD pipeline must include linting, testing, and build verification. Performance budgets must be monitored and enforced. Accessibility audits must be conducted for all user-facing features. Documentation must be maintained for all public APIs and component interfaces.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and guidelines. All pull requests must demonstrate compliance with these principles through automated checks and manual review. Complex implementations require architectural documentation and justification. Performance regressions or accessibility violations are blocking issues requiring immediate resolution.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-09-21 | **Last Amended**: 2025-09-21

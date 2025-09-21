@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Roboto', sans-serif;
+}
+
+#root {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Space background with twinkling stars */
+.space-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(ellipse at center, #1a1a4a 0%, #0a0a23 70%);
+  overflow: hidden;
+  z-index: -1;
+}
+
+.stars {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 3s infinite;
+}
+
+.star:nth-child(odd) {
+  animation-delay: 1.5s;
+}
+
+.star:nth-child(3n) {
+  animation-delay: 0.5s;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+/* Pirate theme animations */
+@keyframes pirateFloat {
+  0%, 100% { 
+    transform: translateY(0px) rotate(0deg) scale(1);
+    filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+  }
+  33% { 
+    transform: translateY(-12px) rotate(8deg) scale(1.1);
+    filter: drop-shadow(4px 4px 8px rgba(0,0,0,0.4));
+  }
+  66% { 
+    transform: translateY(-6px) rotate(-5deg) scale(0.95);
+    filter: drop-shadow(1px 1px 2px rgba(0,0,0,0.2));
+  }
+}
+
+@keyframes treasureGlow {
+  0%, 100% { 
+    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6)) brightness(1);
+    transform: scale(1);
+  }
+  50% { 
+    filter: drop-shadow(0 0 16px rgba(255, 215, 0, 0.9)) brightness(1.2);
+    transform: scale(1.1);
+  }
+}
+
+@keyframes sailAcross {
+  0% { 
+    transform: translateX(-100px) rotate(-5deg);
+    opacity: 0.3;
+  }
+  10% { 
+    opacity: 0.8;
+  }
+  90% { 
+    opacity: 0.8;
+  }
+  100% { 
+    transform: translateX(calc(100vw + 100px)) rotate(5deg);
+    opacity: 0.3;
+  }
+}
+
+@keyframes gentleSway {
+  0%, 100% { transform: translateY(0px) rotate(0deg) scale(1); }
+  50% { transform: translateY(-8px) rotate(2deg) scale(1.05); }
+}
+
+@keyframes swimAround {
+  0%, 100% { 
+    transform: translateX(0px) translateY(0px) scaleX(1);
+  }
+  25% { 
+    transform: translateX(20px) translateY(-10px) scaleX(-1);
+  }
+  50% { 
+    transform: translateX(10px) translateY(-15px) scaleX(1);
+  }
+  75% { 
+    transform: translateX(-10px) translateY(-5px) scaleX(-1);
+  }
+}
+
+@keyframes oceanWave {
+  0%, 100% { 
+    transform: translateX(-50%) translateY(0px) rotate(0deg) scaleY(1);
+    border-radius: 50%;
+  }
+  25% { 
+    transform: translateX(-50%) translateY(-15px) rotate(1deg) scaleY(1.1);
+    border-radius: 60% 40%;
+  }
+  50% { 
+    transform: translateX(-50%) translateY(-25px) rotate(0deg) scaleY(0.9);
+    border-radius: 40% 60%;
+  }
+  75% { 
+    transform: translateX(-50%) translateY(-10px) rotate(-1deg) scaleY(1.05);
+    border-radius: 55% 45%;
+  }
+}
+
+/* Space theme animations */
+@keyframes blackHoleRotate {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.05); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes blackHolePulse {
+  0%, 100% { 
+    transform: scale(1); 
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.8), inset 0 0 10px rgba(0, 0, 0, 1); 
+  }
+  50% { 
+    transform: scale(1.1); 
+    box-shadow: 0 0 30px rgba(0, 0, 0, 1), inset 0 0 15px rgba(0, 0, 0, 1); 
+  }
+}
+
+@keyframes galaxyRotate {
+  0% { transform: rotate(0deg) scale(1); }
+  25% { transform: rotate(90deg) scale(1.02); }
+  50% { transform: rotate(180deg) scale(0.98); }
+  75% { transform: rotate(270deg) scale(1.01); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes nebulaFloat {
+  0%, 100% { 
+    transform: translateY(0px) translateX(0px) scale(1); 
+    opacity: 0.3; 
+  }
+  25% { 
+    transform: translateY(-8px) translateX(3px) scale(1.05); 
+    opacity: 0.4; 
+  }
+  50% { 
+    transform: translateY(-5px) translateX(-2px) scale(0.95); 
+    opacity: 0.25; 
+  }
+  75% { 
+    transform: translateY(3px) translateX(5px) scale(1.02); 
+    opacity: 0.35; 
+  }
+}
+
+@keyframes ufoFly {
+  0% { 
+    transform: translateX(-100px) translateY(0px); 
+    opacity: 0; 
+  }
+  10% { opacity: 0.7; }
+  20%, 80% { 
+    opacity: 0.7; 
+    transform: translateY(0px); 
+  }
+  30% { transform: translateY(-10px); }
+  50% { transform: translateY(5px); }
+  70% { transform: translateY(-5px); }
+  90% { opacity: 0.7; }
+  100% { 
+    transform: translateX(calc(100vw + 100px)) translateY(0px); 
+    opacity: 0; 
+  }
+}
+
+@keyframes ufoLightBlink {
+  0%, 80%, 100% { 
+    opacity: 0.3; 
+    transform: scale(1); 
+  }
+  10%, 70% { 
+    opacity: 1; 
+    transform: scale(1.3); 
+    box-shadow: 0 0 8px rgba(138, 180, 248, 1), 0 0 16px rgba(138, 180, 248, 0.6); 
+  }
+  40% { 
+    opacity: 0.8; 
+    transform: scale(1.1); 
+  }
+}
+
+@keyframes cosmicDust {
+  0% { 
+    transform: translateX(-20px) translateY(0px) rotate(0deg); 
+    opacity: 0; 
+  }
+  10% { opacity: 0.4; }
+  50% { 
+    transform: translateX(50vw) translateY(-20px) rotate(180deg); 
+    opacity: 0.4; 
+  }
+  90% { opacity: 0.4; }
+  100% { 
+    transform: translateX(calc(100vw + 20px)) translateY(-40px) rotate(360deg); 
+    opacity: 0; 
+  }
+}
+
+/* Clock container responsiveness */
+@media (max-width: 768px) {
+  .clock-container {
+    scale: 0.8;
+  }
+}
+
+@media (max-width: 480px) {
+  .clock-container {
+    scale: 0.6;
+  }
+}
